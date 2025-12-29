@@ -1,0 +1,33 @@
+# コンパイル済みファイル 
+*.ex5 
+*.ex4 
+ 
+# シンボリックリンク先のフォルダ（OneDriveで管理） 
+Data/ 
+Backtest_Results/ 
+Historical_Data/ 
+ 
+# 個別の大容量ファイル 
+*.csv 
+*.txt 
+ 
+# ログファイル 
+*.log 
+ 
+# MT5バックテスト結果 
+*.htm 
+*.gif 
+ 
+# 一時ファイル 
+~$* 
+.DS_Store 
+Thumbs.db 
+ 
+# Python関連 
+__pycache__/ 
+*.pyc 
+.ipynb_checkpoints/ 
+ 
+# 環境設定（ローカル固有） 
+.vscode/ 
+.idea/ 
