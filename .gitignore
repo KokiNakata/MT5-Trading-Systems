@@ -1,33 +1,37 @@
-# ƒRƒ“ƒpƒCƒ‹Ï‚İƒtƒ@ƒCƒ‹ 
-*.ex5 
-*.ex4 
- 
-# ƒVƒ“ƒ{ƒŠƒbƒNƒŠƒ“ƒNæ‚ÌƒtƒHƒ‹ƒ_iOneDrive‚ÅŠÇ—j 
-Data/ 
-Backtest_Results/ 
-Historical_Data/ 
- 
-# ŒÂ•Ê‚Ì‘å—e—Êƒtƒ@ƒCƒ‹ 
-*.csv 
-*.txt 
- 
-# ƒƒOƒtƒ@ƒCƒ‹ 
-*.log 
- 
-# MT5ƒoƒbƒNƒeƒXƒgŒ‹‰Ê 
-*.htm 
-*.gif 
- 
-# ˆêƒtƒ@ƒCƒ‹ 
-~$* 
-.DS_Store 
-Thumbs.db 
- 
-# PythonŠÖ˜A 
-__pycache__/ 
-*.pyc 
-.ipynb_checkpoints/ 
- 
-# ŠÂ‹«İ’èiƒ[ƒJƒ‹ŒÅ—Lj 
-.vscode/ 
-.idea/ 
+# ã‚³ãƒ³ãƒ‘ã‚¤ãƒ«æ¸ˆã¿ãƒ•ã‚¡ã‚¤ãƒ«
+*.ex5
+*.ex4
+
+# ã‚·ãƒ³ãƒœãƒªãƒƒã‚¯ãƒªãƒ³ã‚¯å…ˆã®ãƒ•ã‚©ãƒ«ãƒ€ï¼ˆOneDriveã§ç®¡ç†ï¼‰
+Data/
+Backtest_Results/
+Historical_Data/
+
+# å¤§å®¹é‡ãƒ•ã‚¡ã‚¤ãƒ«
+*.csv
+*.txt
+
+# ãƒ­ã‚°ãƒ•ã‚¡ã‚¤ãƒ«
+*.log
+
+# MT5ãƒãƒƒã‚¯ãƒ†ã‚¹ãƒˆçµæœ
+*.htm
+*.gif
+
+# ä¸€æ™‚ãƒ•ã‚¡ã‚¤ãƒ«
+~$*
+.DS_Store
+Thumbs.db
+
+# Pythoné–¢é€£
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# å€‹äººè¨­å®šï¼ˆãƒ­ãƒ¼ã‚«ãƒ«ä¿æœ‰ï¼‰
+.vscode/
+.idea/
+
+# ä¸€æ™‚ã‚¹ã‚¯ãƒªãƒ—ãƒˆï¼ˆãƒ•ã‚¡ã‚¤ãƒ«åé›†ç”¨ï¼‰
+collect_files_for_claude.ps1
+collect_files_for_claude.py
